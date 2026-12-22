@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.30.2
+- TTS com voz neural (edge-tts instalado em tts-venv) e fallback para espeak-ng.
+- Voz do espeak usa a região correta (pt-BR x pt-PT) e velocidade mais natural.
+- HUD do histórico: inicial do jogador no lugar do ícone de cabeça, que não
+  renderiza em HUD (aparecia quebrado).
+
 ## 1.30.1
 - Balão nativo da LabyMod: bandeiras agora são desenhadas como texto colorido
   (blocos com as cores do país + código), porque ícones quebram o balão nativo.
