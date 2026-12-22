@@ -1,0 +1,194 @@
+# Changelog
+
+## 1.30.0
+- Instalador remoto (install-remote.sh): baixa o jar mais recente e instala sem clonar.
+- install.sh detecta todas as pastas de addons (--all) e substitui o jar de forma atômica.
+- release.sh: testes, build, dist, commit, tag e push em um comando.
+- Documentação de instalação (docs/installation.md), badges no README e CI
+  validando scripts bash e Python.
+
+## 1.29.0
+- HUD de status: motores atuais, canais/pendentes por jogador, tempo da última
+  transcrição e tamanho do cache.
+- Instaladores: install.sh (Linux/macOS) e install.ps1 (Windows).
+- Documentação em docs/: motores, comandos, balões e problemas comuns.
+- GitHub Actions valida JSON e i18n a cada push.
+- Testes extras: mapa país → idioma, codec de perfis e listas de jogadores;
+  PlayerNameList centraliza o parse das listas das configurações.
+
+## 1.28.3
+- Corrigido: /vt repair e a manutenção podiam travar o jogo esperando o Argos;
+  agora rodam em segundo plano.
+- Corrigido: /vt translate mandava mensagem fora da thread de render.
+
+## 1.28.2
+- Corrigido: reativar o addon pela LabyMod sem reiniciar o launcher. O callback
+  onActivated() agora reinicializa o addon, e enable() limpa um estado parcial
+  antes de começar.
+
+## 1.28.1
+- Bandeiras voltam a aparecer no balão da LabyMod; nova opção para desligá-las
+  caso o balão não apareça em algum sistema.
+
+## 1.28.0
+- Histórico: entradas novas aparecem embaixo (ordem cronológica) no HUD.
+- Configurações que exigem reinício do motor (executável do Whisper, VAD e seus
+  limites, caminhos do Argos) agora reiniciam o processo sozinhas ao mudar.
+- TTS escolhe a voz pelo idioma da tradução (espeak e edge-tts).
+- Histórico não duplica mais frases repetidas consecutivas.
+- Limpeza de memórias por jogador (gerações/parciais) e caches de país.
+
+## 1.27.0
+- Histórico com scroll: deslocamento no HUD e /vt history paginado com botões
+  (anterior, próxima, exportar, limpar).
+- /vt recommended aplica predefinições recomendadas; limite de distância passa
+  a ser ativado por padrão (64 blocos) em novas instalações.
+- Nível de voz calculado sobre os últimos 50 ms (mais leve por jogador).
+
+## 1.26.0
+- Corrigido: balão da LabyMod não aparecia com indicador de bandeiras (ícones
+  quebram o balão nativo); nesse balão o indicador usa códigos.
+- TTS: detecta mais sintetizadores (spd-say, espeak-ng, festival, flite...),
+  fallback edge-tts + player, comando /vt tts e aviso com instrução de instalação.
+- Histórico: cor real do nome persistida (Laby+ amarelo, LabyMod azul, normal
+  branco), sem duplicar hora/nome, gravação segura entre recargas e formato
+  antigo ainda aceito.
+- /vt doctor mostra TTS e as últimas traduções do histórico.
+
+## 1.25.0
+- Corrigido: o balão próprio (FANCY) não aparecia (o pipeline tratava como balão nativo).
+- /vt doctor: diagnóstico de motores, balão, tag, caches e histórico.
+- /vt repair [cache|engines|all]: reinicia motores e limpa caches.
+- Configuração "Manutenção": reparar, limpar caches, restaurar configurações ou tudo.
+
+## 1.24.0
+- Editor visual no chat (/vt editor): prévia do balão e opções clicáveis para
+  estilo, exibição, indicador, original, ao vivo, voz, país, distância,
+  contraste, tamanho da bandeira e duração.
+
+## 1.23.0
+- Balão customizado "Próprio" (FANCY): desenhado pelo addon com cantos
+  arredondados, sombra, borda, cauda e texto multilinha (texturas incluídas).
+- Estilos do balão customizado: Balão nativo, Próprio e Tag.
+
+## 1.22.0
+- Perfis de configuração: /vt profile save|load|list|delete e campo "Perfil ativo"
+  na configuração para carregar um perfil pelo nome em um clique.
+
+## 1.21.0
+- Idiomas por jogador editáveis na configuração (Nome:idioma), com sincronização
+  da memória de idiomas e nomes offline guardados.
+- Tradução do chat pode aparecer no chat, no balão do remetente ou nos dois.
+- Contraste automático das cores do balão (texto legível em fundo claro ou escuro).
+
+## 1.20.0
+- Histórico de traduções personalizável: número de entradas, altura máxima,
+  hora, texto original, cabeça do jogador, bandeira do país e destaque amarelo
+  para usuários LabyMod+ (os demais em branco).
+- Histórico mostra sempre as entradas mais novas quando não cabe tudo, e pode
+  ser exportado com /vt history export (translation-history.txt).
+- 27 idiomas novos no seletor de destino (norueguês, tailandês, indonésio...).
+- Cache de traduções em disco: frases repetidas são instantâneas e sobrevivem
+  ao reinício.
+- Thresholds do VAD (limite, fala mínima, silêncio mínimo) e energia mínima do
+  áudio agora são configuráveis.
+
+## 1.19.0
+- CUSTOM_BUBBLE agora tem estilo "Balão" de verdade (balão arredondado com cauda
+  da LabyMod) com cabeça do jogador, nome e moldura decorativa; o estilo "Tag"
+  antigo continua disponível.
+- Histórico: cache em memória evita que ele suma ao recarregar o addon por editar
+  uma configuração.
+
+## 1.18.2
+- Corrigido: faster_whisper_worker.py não estava no jar (caminho errado), o que
+  quebrava o faster-whisper mesmo com o ambiente instalado.
+- Balão customizado: resolução do jogador por proximidade com fallback e sem
+  derrubar o balão quando a detecção de país falha.
+- Removido __pycache__ do jar; .gitignore atualizado.
+
+## 1.18.0
+- Histórico persistente em disco: editar configurações do addon/HUD não apaga mais
+  as mensagens.
+- Widget de histórico personalizável: número de entradas, hora e texto original
+  (além de escala, cores e altura de linha do HUD).
+- `/vt history clear` limpa o histórico.
+
+## 1.17.0
+- Edição do balão da LabyMod ao vivo: o balão é atualizado no lugar (remove as
+  linhas anteriores) em vez de empilhar mensagens.
+- Idioma do jogador: o país não sobrescreve mais o idioma detectado pelo Whisper
+  (um jogador dos EUA falando espanhol aparecia como inglês).
+- Termos entre aspas são preservados e anotados: (tradução) "original".
+- Velocidade: intervalo ao vivo padrão de 1 s (mínimo 0,5 s), faster-whisper
+  usado no modo ao vivo quando selecionado.
+
+## 1.16.0
+- Glossário personalizado: força o significado de termos em qualquer motor
+  (`pussy => vagina; brb => já volto`).
+- Modo Automático agora usa o Google grátis primeiro (mais natural) e Argos/MyMemory
+  como reserva.
+- Quebra automática do balão da LabyMod: ele quebra as linhas e cresce com a mensagem.
+
+## 1.15.0
+- Palavras isoladas (como "Hello") são traduzidas: duração mínima de fala reduzida.
+- Nova opção "Tradução literal": mantém gírias, piadas e palavrões sem suavizar
+  (motores compatíveis com OpenAI).
+- Corrigido: desativar/reativar o addon sem reiniciar o jogo.
+
+## 1.14.0
+- Corrigido: desativar e reativar o addon pela LabyMod sem reiniciar o jogo.
+  Listeners, comando, tag do balão e recursos agora são desregistrados ao desativar
+  e recriados ao ativar.
+- Registro de listeners/comandos tolerante a falhas (não aborta a ativação).
+
+## 1.13.0
+- Primeira execução escolhe o idioma de destino pelo idioma do jogo.
+- Motores e modelos são baixados em segundo plano logo ao iniciar, para a primeira fala não esperar download.
+- Jar versionado em `dist/` para baixar sem clonar.
+
+## 1.12.0
+- Limite de distância opcional (`distanceLimit`, `maxDistanceBlocks` de 4 a 128).
+- `/vt players` mostra a distância em blocos.
+
+## 1.11.0
+- Gerenciar jogadores selecionados pela configuração (`selectedPlayers`).
+- Nomes de jogadores offline ficam guardados até aparecerem.
+
+## 1.10.0
+- Balão da LabyMod recebe uma única mensagem por fala (original em cima, tradução embaixo).
+- faster-whisper ausente avisa no chat, cai para whisper.cpp e instala em segundo plano.
+- Detecção de idioma considera o sistema de escrita (kana, hangul, han, cirílico...).
+
+## 1.9.0
+- `/vt translate`, listas clicáveis em `/vt stt` e `/vt mode`, `/vt country` interativo.
+- Filtro de alucinações clássicas do Whisper.
+- Bandeiras maiores por padrão.
+
+## 1.8.0
+- País detectado pela LabyMod (snapshot do usuário), com skin/nome/locale como reserva.
+- Correções no balão customizado e nas cores das bandeiras.
+
+## 1.7.0
+- `whisper-server` corrigido (flag `--temperature` inválida derrubava o servidor).
+- Nomes de idioma convertidos para códigos ISO corretamente.
+- `pt` → `pt-BR` não traduz mais o mesmo idioma.
+- Fallback de tradução em cadeia: Argos → Google grátis → MyMemory.
+- Pool de tradução com paralelismo real e canais por jogador com limite.
+
+## 1.6.0
+- faster-whisper (CTranslate2) como motor de fala.
+- Detecção de país e mapeamento país → idioma.
+- Canais independentes por jogador.
+
+## 1.5.0
+- Indicador de atividade de voz, transcrição ao vivo e melhorias no balão.
+
+## 1.4.0
+- Motores de fala selecionáveis (whisper.cpp auto/CLI/servidor, OpenAI, Groq).
+
+## 1.3.0
+- Parâmetros de precisão do Whisper, filtro de energia de voz e correções do balão.
+
+## 1.0.0
+- Primeira versão: whisper.cpp + Argos, nametag/balão, cores, comandos, seleção de jogadores.
