@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.30.5
+- Bandeiras com ícone de volta ao balão da LabyMod (flagsInBubble, padrão ligado).
+- Indicador não mostra mais "PT -> PT" quando origem e destino são o mesmo idioma.
+- Nametag não duplica mais o sufixo se um listener antigo sobreviver a um reload.
+
 ## 1.30.4
 - HUD do histórico: opção "Estilo da bandeira" (blocos coloridos, ícone ou só código)
   e deslocamento até 200 entradas.
