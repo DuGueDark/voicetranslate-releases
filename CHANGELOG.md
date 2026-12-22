@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.30.9
+- Balão da LabyMod: o editor ao vivo não pode mais esvaziar o balão (o que o
+  fazia fechar) e passa a ser opcional (desligado por padrão).
+- /vt doctor mostra quantas linhas o seu balão tem agora (diagnóstico).
+- Log de debug do envio de balões.
+
 ## 1.30.8
 - Quebra de linha corrigida: palavras maiores que a largura (URLs, palavras
   longas) agora são divididas e quebras existentes são preservadas.
