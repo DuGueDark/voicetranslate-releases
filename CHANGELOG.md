@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.30.8
+- Quebra de linha corrigida: palavras maiores que a largura (URLs, palavras
+  longas) agora são divididas e quebras existentes são preservadas.
+- Overlay: parciais e atividade de voz são limpos ao fechar e expiram sozinhos.
+
 ## 1.30.7
 - Corrigido de verdade: reativar o addon em runtime falhava com "Cannot register
   the same category twice" e abortava a inicialização. A categoria agora é
