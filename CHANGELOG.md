@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.30.7
+- Corrigido de verdade: reativar o addon em runtime falhava com "Cannot register
+  the same category twice" e abortava a inicialização. A categoria agora é
+  registrada com tolerância e o addon volta a funcionar ao religar.
+
 ## 1.30.6
 - /vt tts usa a voz e a velocidade configuradas (e mostra qual voz será usada).
 - Mais vozes neurais mapeadas por idioma (norueguês, tailandês, indonésio, hebraico...).
