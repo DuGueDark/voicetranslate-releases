@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voice Translate - tradução do voice chat para LabyMod</title>
+  <meta name="description" content="Addon de LabyMod 4 que traduz o voice chat do Minecraft em tempo real.">
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0; font-family: system-ui, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #16213a, #0b1020 60%);
+      color: #e6edf7; min-height: 100vh;
+    }
+    main { max-width: 900px; margin: 0 auto; padding: 48px 24px; }
+    h1 { font-size: 2.6rem; margin: 0; letter-spacing: 1px; }
+    h1 span { color: #55ffff; }
+    p.lead { color: #9fb3d1; font-size: 1.15rem; }
+    .buttons { display: flex; gap: 12px; flex-wrap: wrap; margin: 28px 0; }
+    a.button {
+      display: inline-block; padding: 12px 20px; border-radius: 10px;
+      text-decoration: none; font-weight: 600;
+      background: #55ffff; color: #061018;
+    }
+    a.button.secondary { background: transparent; color: #55ffff; border: 1px solid #2b3c60; }
+    pre {
+      background: #0d1526; border: 1px solid #22304d; border-radius: 10px;
+      padding: 16px; overflow-x: auto; color: #a5d6ff;
+    }
+    section { margin-top: 36px; }
+    h2 { color: #55ff55; font-size: 1.2rem; }
+    ul { line-height: 1.7; color: #c3d1e6; }
+    img { max-width: 100%; border-radius: 12px; }
+    footer { margin-top: 48px; color: #6b7fa0; font-size: .9rem; }
+    a { color: #55ffff; }
+  </style>
+</head>
+<body>
+<main>
+  <img src="banner.svg" alt="Voice Translate">
+  <h1>Voice <span>Translate</span></h1>
+  <p class="lead">Tradução do voice chat do Minecraft para LabyMod 4, em tempo real.</p>
+
+  <div class="buttons">
+    <a class="button" href="https://github.com/DuGueDark/voicetranslate-releases/releases/latest/download/voicetranslate.jar">Baixar o jar</a>
+    <a class="button secondary" href="https://github.com/DuGueDark/voicetranslate-releases">GitHub</a>
+    <a class="button secondary" href="https://github.com/DuGueDark/voicetranslate-releases/blob/main/FAQ.md">FAQ</a>
+  </div>
+
+  <section>
+    <h2>Instalação</h2>
+    <ol>
+      <li>Baixe o <code>voicetranslate.jar</code>.</li>
+      <li>Copie para <code>~/.minecraft/labymod-neo/addons/</code> (Windows: <code>C:\Users\você\.minecraft\labymod-neo\addons\</code>).</li>
+      <li>Abra a LabyMod e pronto - não precisa configurar nada.</li>
+    </ol>
+    <pre>./install-remote.sh   # instala direto do GitHub</pre>
+  </section>
+
+  <section>
+    <h2>Recursos</h2>
+    <ul>
+      <li>Fala para texto: whisper.cpp, faster-whisper, OpenAI ou Groq.</li>
+      <li>Tradução: Google grátis, Argos, MyMemory, LibreTranslate, Lingva, OpenAI, DeepL ou Azure, com fallback automático.</li>
+      <li>Canais independentes por jogador - fala nova tem prioridade.</li>
+      <li>Transcrição parcial ao vivo e balões que crescem com o texto.</li>
+      <li>Bandeiras, glossário personalizado, tradução literal e limite de distância.</li>
+    </ul>
+  </section>
+
+  <footer>
+    Requer LabyMod 4 (Minecraft 26.4), o addon Voice Chat da LabyMod e Java 21.
+    Código-fonte privado; distribuição oficial por
+    <a href="https://github.com/DuGueDark/voicetranslate-releases">voicetranslate-releases</a>.
+  </footer>
+</main>
+</body>
+</html>

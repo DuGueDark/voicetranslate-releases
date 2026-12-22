@@ -14,6 +14,8 @@ kept private.
 - Latest jar: [`voicetranslate.jar`](voicetranslate.jar) in this repository
 - Or from the [Releases](../../releases/latest) page (`voicetranslate-<version>.jar`)
 
+Also see the [FAQ](FAQ.md) and the [landing page](https://duguedark.github.io/voicetranslate-releases/).
+
 ## Installation
 
 1. Close LabyMod.

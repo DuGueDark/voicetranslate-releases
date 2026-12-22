@@ -1,0 +1,69 @@
+name: Bug report
+description: Something is not working in Voice Translate
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Fill in as much as you can.
+        Try `/vt doctor` and `/vt repair all` first and paste the output here.
+  - type: input
+    id: version
+    attributes:
+      label: Voice Translate version
+      placeholder: "1.30.0"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System
+      placeholder: "Windows 11 / Minecraft 26.4 / LabyMod 51.7 or Linux + Java 21"
+    validations:
+      required: true
+  - type: dropdown
+    id: stt
+    attributes:
+      label: Speech engine
+      options:
+        - whisper.cpp local (auto)
+        - whisper.cpp server
+        - whisper.cpp CLI
+        - faster-whisper
+        - OpenAI-compatible API
+        - Groq
+        - Not sure
+  - type: dropdown
+    id: translation
+    attributes:
+      label: Translation engine
+      options:
+        - Automatic
+        - Google (free)
+        - Argos local
+        - MyMemory
+        - LibreTranslate
+        - Lingva
+        - OpenAI-compatible
+        - DeepL
+        - Azure
+        - Not sure
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: "Enable `/vt debug`, reproduce the bug and paste the `[VoiceTranslate]` lines."
+      render: text
+  - type: textarea
+    id: doctor
+    attributes:
+      label: /vt doctor output
+      render: text
