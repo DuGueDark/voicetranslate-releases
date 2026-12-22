@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.30.1
+- Balão nativo da LabyMod: bandeiras agora são desenhadas como texto colorido
+  (blocos com as cores do país + código), porque ícones quebram o balão nativo.
+- HUD do histórico: sem bandeira duplicada ("BR BR") e sem ícones que não renderizam.
+- /vt doctor mostra o par de tradução e avisa quando origem e destino são o mesmo idioma.
+
 ## 1.30.0
 - Instalador remoto (install-remote.sh): baixa o jar mais recente e instala sem clonar.
 - install.sh detecta todas as pastas de addons (--all) e substitui o jar de forma atômica.
