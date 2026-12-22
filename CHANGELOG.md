@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.31.0
+- faster-whisper: worker persistente (modo serve) mantém o modelo carregado
+  entre falas, com fallback para um processo por frase.
+- Documentação de como compilar o whisper.cpp no macOS.
+
 ## 1.30.9
 - Balão da LabyMod: o editor ao vivo não pode mais esvaziar o balão (o que o
   fazia fechar) e passa a ser opcional (desligado por padrão).
