@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.31.4
+- Bandeiras em texto: o código do idioma agora é convertido para o país certo
+  (`pt` -> Brasil, `en` -> EUA, `ja` -> Japão). Antes só idiomas que coincidiam
+  com códigos de país tinham cores; os outros ficavam cinza.
+- Bandeiras: quando o ícone do país não está disponível, o indicador desenha os
+  blocos coloridos em vez de sumir.
+- Balão piscando corrigido: o editor agora adiciona a mensagem nova e só depois
+  remove a anterior (o balão nunca fica vazio), e tudo roda na thread de render.
+- A transcrição parcial não é mais apagada logo após ser exibida (era o que
+  fazia a nametag piscar).
+- A sua própria fala não envia mais balão nem tag (o jogo não desenha o seu
+  nametag): a sua tradução aparece só na barra de ação.
+- /vt recommended não liga mais a edição ao vivo do balão.
+
 ## 1.31.3
 - Corrigido: o balão de fala não aparecia porque a extração de texto simples
   estourava com ícones (bandeiras) no componente e abortava o envio antes de o
