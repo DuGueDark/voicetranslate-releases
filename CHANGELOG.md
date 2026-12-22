@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.30.6
+- /vt tts usa a voz e a velocidade configuradas (e mostra qual voz será usada).
+- Mais vozes neurais mapeadas por idioma (norueguês, tailandês, indonésio, hebraico...).
+- HUD do histórico: estilo da bandeira padrão agora é o ícone real.
+- Indicador de atividade de voz com o ícone de som da LabyMod e barra com blocos
+  que sempre renderizam.
+
 ## 1.30.5
 - Bandeiras com ícone de volta ao balão da LabyMod (flagsInBubble, padrão ligado).
 - Indicador não mostra mais "PT -> PT" quando origem e destino são o mesmo idioma.
