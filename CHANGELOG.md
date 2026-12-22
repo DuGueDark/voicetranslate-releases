@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.31.1
+- Bandeiras: o componente voltou ao formato mínimo que renderiza (apenas
+  tamanho), removendo largura/altura/placeholder/cor extras que faziam o ícone
+  desaparecer em alguns renderers.
+
 ## 1.31.0
 - faster-whisper: worker persistente (modo serve) mantém o modelo carregado
   entre falas, com fallback para um processo por frase.
