@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.30.4
+- HUD do histórico: opção "Estilo da bandeira" (blocos coloridos, ícone ou só código)
+  e deslocamento até 200 entradas.
+- Proteção contra recarregamento em loop ao carregar um perfil de configuração.
+
 ## 1.30.3
 - Seletor de voz do TTS: "Voz do TTS" e "Velocidade da voz" na configuração e
   /vt voice (lista as vozes do idioma de destino com clique para escolher).
