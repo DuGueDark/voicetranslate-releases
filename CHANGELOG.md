@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.31.2
+- /vt bubble test: envia uma mensagem de teste ao balão e mostra quantas linhas
+  ele tinha antes e depois (isola o problema de envio x renderização).
+- /vt doctor indica o próximo passo conforme o número de linhas do balão.
+
 ## 1.31.1
 - Bandeiras: o componente voltou ao formato mínimo que renderiza (apenas
   tamanho), removendo largura/altura/placeholder/cor extras que faziam o ícone
