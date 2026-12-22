@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.31.3
+- Corrigido: o balão de fala não aparecia porque a extração de texto simples
+  estourava com ícones (bandeiras) no componente e abortava o envio antes de o
+  balão receber a mensagem. Agora ícones e componentes desconhecidos são
+  ignorados sem exceção.
+- O balão nativo da LabyMod e a tradução no balão do chat usam bandeiras em
+  texto (blocos coloridos + código), nunca ícones que o balão não desenha.
+- A cabeça do jogador no balão customizado virou a inicial do nome, porque o
+  balão nativo não desenha ícones.
+- A sua própria tradução agora aparece na barra de ação: o jogo não desenha o
+  seu próprio nametag nem o seu balão.
+- /vt bubble test [jogador] testa o caminho real (bandeiras, original e editor),
+  mostra as linhas antes e logo depois do envio e o estado do balão após 2 s.
+  Sem nome, prefere outro jogador próximo.
+
 ## 1.31.2
 - /vt bubble test: envia uma mensagem de teste ao balão e mostra quantas linhas
   ele tinha antes e depois (isola o problema de envio x renderização).
