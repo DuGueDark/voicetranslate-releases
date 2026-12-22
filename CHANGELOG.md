@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.30.3
+- Seletor de voz do TTS: "Voz do TTS" e "Velocidade da voz" na configuração e
+  /vt voice (lista as vozes do idioma de destino com clique para escolher).
+- Voz neural edge-tts usada quando disponível, com fallback espeak-ng.
+
 ## 1.30.2
 - TTS com voz neural (edge-tts instalado em tts-venv) e fallback para espeak-ng.
 - Voz do espeak usa a região correta (pt-BR x pt-PT) e velocidade mais natural.
