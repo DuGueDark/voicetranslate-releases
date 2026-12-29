@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.31.7
+- Cabeça real do jogador no lugar da inicial `[D]`: no balão de fala
+  (nativo/customizado e no balão próprio) e no histórico do HUD, com tinta
+  branca para a skin não escurecer. A inicial fica só como fallback.
+- Configurações de jogador persistem ao sair do Minecraft/reiniciar o
+  launcher: o interruptor "só traduzir para jogadores selecionados" não é
+  mais alterado sozinho na abertura (antes o serviço desligava na abertura e
+  religava ao restaurar os nomes, então a escolha do usuário nunca ficava).
+  Os nomes selecionados continuam salvos e restaurados.
+- Ícone e banner do addon refeitos no estilo do banner do GitHub (fundo navy,
+  balão de fala com ondas de voz ciano/verde/amarelo): ícone 256x256 e
+  preview 1200x420 com exemplo DE -> PT.
+
 ## 1.31.6
 - Histórico do HUD não atualizava mais: a detecção de mudança usava
   `Component.toString()` das linhas (componentes vazios com tudo nos filhos),
