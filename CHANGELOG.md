@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.31.5
+- Bandeiras reais no balão de fala (nativo, customizado e do chat): o ícone do
+  país substitui os blocos coloridos, com a proporção real do atlas do LabyMod
+  (49x32, retangular como a bandeira do lado do nome no TAB) e tinta branca
+  explícita — sem isso a cor escura do texto do balão multiplicava o ícone e a
+  bandeira aparecia como um quadrado preto. Países sem ícone mostram o código
+  (ex.: `CO`) em vez de blocos não-identificáveis.
+- Histórico: a bandeira agora resolve código de país primeiro (antes `BR`,
+  `CO`, `US` etc. eram tratados como idioma e caíam para texto puro), e o
+  widget usa o país real do jogador segundo o LabyMod (mesma fonte da bandeira
+  do TAB), caindo para o país do idioma falado (`de` -> DE, `es` -> ES) quando
+  o LabyMod não conhece o país.
+- Histórico: a cor do nome agora é a cor real do LabyMod (`displayColor`, a
+  mesma usada no TAB/nametag, incluindo cores de grupo/staff), em vez do
+  palpite fixo amarelo/ciano/branco que sobrescrevia a cor lida.
+- Corrigido o histórico mostrando a mesma bandeira (BR) para todo mundo: o
+  fallback que atribuía o país do idioma local a jogadores desconhecidos foi
+  removido.
+- Corrigido o código do idioma colado no texto da tradução (`ENVoice...`):
+  o indicador passa a terminar com espaço.
+- A onda de voz do voice chat não é mais suprimida por padrão
+  (`suppressVoiceChatWaveform=false`): o balão de fala mantém as ondas enquanto
+  a mensagem é digitalizada em tempo real.
+
 ## 1.31.4
 - Bandeiras em texto: o código do idioma agora é convertido para o país certo
   (`pt` -> Brasil, `en` -> EUA, `ja` -> Japão). Antes só idiomas que coincidiam
