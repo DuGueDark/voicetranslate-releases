@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.31.6
+- Histórico do HUD não atualizava mais: a detecção de mudança usava
+  `Component.toString()` das linhas (componentes vazios com tudo nos filhos),
+  que pode não refletir texto/cor/ícones. Substituída por uma impressão
+  estrutural própria (textos, cores, ícones e tamanhos), que detecta qualquer
+  mudança renderizada.
+- Traduções do chat agora entram no histórico (antes só as de voz eram
+  gravadas, então o histórico parecia congelado ao testar pelo chat).
+- Novo ajuste "Tamanho da bandeira" (4-24px) nas configurações do widget do
+  histórico; a largura mantém a proporção real 49x32.
+- Balão próprio (design nosso): fundo e texto agora são enviados com ordem de
+  renderização explícita (fundo 0, texto 1) — sem isso o fundo escuro podia
+  ser desenhado por cima do texto, deixando aquela placa vazia. Largura e
+  altura de linha ganharam tetos de segurança contra medições absurdas.
+
 ## 1.31.5
 - Bandeiras reais no balão de fala (nativo, customizado e do chat): o ícone do
   país substitui os blocos coloridos, com a proporção real do atlas do LabyMod
